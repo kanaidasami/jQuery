@@ -1,0 +1,12 @@
+
+
+$.ajax({
+               type : "GET",
+               url : "https://official-joke-api.appspot.com/random_joke",
+               success : function (res) {
+                  console.log(res);
+                  $('.ajax-data .type').text(" TYPE : " + res.type);
+                  $('.ajax-data .setup').text("SETUP : " + res.setup);
+                  $('.ajax-data .punchline').text("Punchline : " + res.punchline);
+               }
+ })
